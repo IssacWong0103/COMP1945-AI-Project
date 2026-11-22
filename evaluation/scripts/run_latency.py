@@ -149,7 +149,9 @@ def main() -> None:
     wardrobe_items = manifests[0]["items"] if manifests else []
     body_dir = data_root / "body_photos"
     body_photos = sorted(
-        p for p in body_dir.iterdir() if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"}
+        p
+        for p in body_dir.iterdir()
+        if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"} and p.stat().st_size >= 8_000
     ) if body_dir.is_dir() else []
 
     results: list[dict] = []

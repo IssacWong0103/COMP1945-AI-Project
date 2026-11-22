@@ -10,5 +10,31 @@
       "Practical to wear": 3.96
     },
     "judge_agreement_within_1": 1.0
+  },
+  "tryon": {
+    "count": 20,
+    "n_items": 10,
+    "overall_mean": 4.65,
+    "questions": {
+      "Same person": 4.9,
+      "Natural proportions": 4.6,
+      "Photorealistic": 4.55,
+      "No artifacts": 4.35,
+      "Garments kept": 4.85
+    },
+    "judge_agreement_within_1": 1.0,
+    "garment_fidelity_ge4": 1.0,
+    "modes": {
+      "kie": 10
+    },
+    "body_photo": "body-02.jpg",
+    "threshold": 3.5,
+    "questions_meeting_threshold": {
+      "Same person": true,
+      "Natural proportions": true,
+      "Photorealistic": true,
+      "No artifacts": true,
+      "Garments kept": true
+    }
   }
 }

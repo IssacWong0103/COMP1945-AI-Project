@@ -181,7 +181,19 @@ _How to read: an independent AI judge rated each item on a 1–5 rubric (blind t
 
 Judge agreement (scores within 1 point): 1.000
 
-Try-on quality was **not scored in this run**: the available profile photos were rejected as not full-body, so no try-on images were generated.
+**Try-on quality (identity, proportions, realism, artifacts, garments kept)** — 10 outfits, 20 ratings (two LLM judges), mean 4.650 / 5
+
+| Rubric question | Mean |
+| --- | ---: |
+| Same person | 4.900 |
+| Natural proportions | 4.600 |
+| Photorealistic | 4.550 |
+| No artifacts | 4.350 |
+| Garments kept | 4.850 |
+
+Judge agreement (scores within 1 point): 1.000
+
+Generation mode: kie=10. Body photo: `body-02.jpg`. Garment-fidelity rate (garments_kept ≥ 4): 1.000.
 
 
 ## 7. Limitations

@@ -240,6 +240,15 @@ def build_report(summary: dict, functional: list[dict]) -> str:
                 lines.append("")
             if block.get("judge_agreement_within_1") is not None:
                 lines.append(f"Judge agreement (scores within 1 point): {_fmt(block.get('judge_agreement_within_1'))}\n")
+            if kind == "tryon":
+                modes = block.get("modes") or {}
+                mode_text = ", ".join(f"{k}={v}" for k, v in modes.items()) or "unknown"
+                body = block.get("body_photo") or "unspecified"
+                fidelity = block.get("garment_fidelity_ge4")
+                extra = f"Generation mode: {mode_text}. Body photo: `{html.escape(str(body))}`."
+                if fidelity is not None:
+                    extra += f" Garment-fidelity rate (garments_kept ≥ 4): {_fmt(fidelity)}."
+                lines.append(extra + "\n")
         if not quality.get("tryon"):
             lines.append("Try-on quality was **not scored in this run**: the available profile photos were rejected as not full-body, so no try-on images were generated.\n")
         lines.append("")

@@ -174,15 +174,44 @@ a best-available outfit.
 **RQ8 decision.** **Not supported** (0.842 < 0.90). Failures triaged: one
 complete-closet policy.
 
-### 2.6 Try-on — not re-measured on this set
+### 2.6 Try-on — realistic and faithful on this body photo
 
-Two images from `backend/uploads/profile/` were copied into the eval body-photo
-folder. Both were **rejected** as not full-body / not usable, so no try-on
-images were generated and RQ6 has **no new evidence**. Previous-run try-on
-scores (mean 4.50 / 5 on 6 images) stay historical and are not mixed into this
-report.
+The previous held-out run had **no RQ6 evidence**: `run_latency.py` always
+seeded `body_photos[0]`, which was a 1 KB blank JPEG (`body-01.jpg`). The real
+full-body photo (`body-02.jpg`) was never tried. That selection bug is fixed
+(photos under 8 KB are skipped). This rerun used **`body-02.jpg`**, which the
+profile checker accepted as full-body with a visible face.
 
-**RQ6 decision.** **Not evaluated** this run.
+**Protocol (matches the pre-registration).** Two complete wardrobes
+(`wardrobe-casual-complete`, `wardrobe-smart-formal`) × all five venues = **10
+outfits**. Each went through live kie.ai GPT Image-2 (`mode=kie` on 10/10; no
+PIL-collage fallback). Two DeepSeek Flash judges (temperature 0.0 and 0.7)
+scored the 1–5 rubric blind to system scores.
+
+| Rubric question | Mean (n = 20 ratings) | ≥ 3.5? |
+| --- | ---: | --- |
+| Same person | 4.90 | yes |
+| Natural proportions | 4.60 | yes |
+| Photorealistic | 4.55 | yes |
+| No artifacts | 4.35 | yes |
+| Garments kept | 4.85 | yes |
+| **Overall** | **4.65** | **yes** |
+
+Judge agreement (scores within 1 point): **1.00**. Garment-fidelity rate
+(`garments_kept` ≥ 4): **1.00**. Weakest question is artifacts (4.35) — judges
+flagged soft shoe logos, pocket blending, and one missing navy accessory.
+Identity and garment category/colour were the strongest.
+
+Generation time is **not** inside the 20 s demo budget (median ≈ 87 s, range
+70–105 s, 10/10 ready). That is a kie.ai round-trip cost, not a screening
+failure, and it is why RQ5 still excludes try-on.
+
+Limitations that stay in force: one consented body photo, n = 10 images,
+LLM-as-a-judge only. A few “bottom” items were rendered as skirts on the male
+model — category-correct, silhouette-surprising — which pulled a couple of
+proportion/realism scores from 5 to 4.
+
+**RQ6 decision.** **Supported** (every rubric mean ≥ 3.5; judges agree).
 
 ---
 
@@ -195,7 +224,7 @@ report.
 | RQ3 recommend | 20–0 vs random; judge mean 4.23/5 | **Supported** |
 | RQ4 reference | +0.019 self-score, δ=0.295; venue-fit unchanged | **Inconclusive** as a product win |
 | RQ5 latency | p95 upload 3.2 s, recommend 10.8 s, all ≤ 20 s | **Supported** (try-on excluded) |
-| RQ6 try-on | Body photos rejected; no images | **Not evaluated** |
+| RQ6 try-on | Mean 4.65/5; all questions ≥ 3.5; agreement 1.00 | **Supported** |
 | RQ7 usability | Out of scope | — |
 | RQ8 functional | 16/19 = 0.842; 3 complete-closet 400s | **Not supported** |
 
@@ -211,8 +240,8 @@ report.
   intervals are wide even when the point estimate is 1.0.
 - **Self-score for recommendation** includes a reference boost, so RQ4 must not
   be over-claimed.
-- **Try-on not re-run.** Available profile images were not accepted as
-  full-body.
+- **Try-on measured on one body photo.** RQ6 now has 10 kie.ai images and two
+  LLM judges, but that is still one identity and a course-scale n.
 - **External APIs.** One 503 on upload was retried; latency and a few tags can
   shift between runs.
 
@@ -220,6 +249,7 @@ report.
 
 On a 159-photo held-out set, USTyle **accepts real garments, now rejects
 multi-item photos, tags category/formality reliably, beats random and
-colour-match recommendations, and stays under 10–11 s at p95** — while
+colour-match recommendations, stays under 10–11 s at p95 for upload/recommend,
+and produces try-on images that two LLM judges rate 4.65/5** — while
 **colour/style accuracy and the retailer-reference boost remain too close to
 call**, and **incomplete closets are hard-rejected instead of falling back**.

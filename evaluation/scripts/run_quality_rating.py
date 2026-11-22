@@ -217,12 +217,15 @@ def main() -> None:
     shuffled = list(outfits)
     rng.shuffle(shuffled)
     # Cap outfit ratings so two judges stay affordable; prefer venue diversity.
-    shuffled = shuffled[:12]
+    outfit_sample = shuffled[:12]
+    # Rate try-on images independently of that cap — otherwise RQ6 is skipped
+    # whenever the 12-outfit draw happens not to include generated try-ons.
+    tryon_sample = [o for o in outfits if o.get("try_on_path")][:10]
 
     rows: list[dict] = []
     failures = 0
     for judge_name, temperature in JUDGES:
-        for outfit in shuffled:
+        for outfit in outfit_sample:
             try:
                 rating = rate_outfit(outfit, temperature=temperature)
             except Exception as exc:  # noqa: BLE001
@@ -240,8 +243,7 @@ def main() -> None:
                 row[key] = _clamp(rating.get(key))
             rows.append(row)
 
-            if not outfit.get("try_on_path"):
-                continue
+        for outfit in tryon_sample:
             try:
                 rating = rate_tryon(outfit, temperature=temperature)
             except Exception as exc:  # noqa: BLE001
