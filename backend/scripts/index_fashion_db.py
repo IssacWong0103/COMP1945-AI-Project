@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Optional offline indexer for Fashion_DB (Uniqlo / Zara folder names).
+"""Optional offline indexer for Fashion_DB (GU / H&M / Uniqlo folder names).
 
 Does not modify or delete images. Writes app/data/fashion_db_index.json.
 Matching already works from the seeded reference_outfits.json.
@@ -84,8 +84,9 @@ def main() -> int:
         print(f"Fashion_DB not found at {FASHION_DB}", file=sys.stderr)
         return 1
     rows: list[dict] = []
+    rows.extend(index_brand(FASHION_DB / "GU", "GU"))
+    rows.extend(index_brand(FASHION_DB / "H&M", "H&M"))
     rows.extend(index_brand(FASHION_DB / "Uniqlo", "Uniqlo"))
-    rows.extend(index_brand(FASHION_DB / "Zara", "Zara"))
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(rows, indent=2), encoding="utf-8")
     print(f"Wrote {len(rows)} entries to {OUT_PATH.relative_to(BACKEND_ROOT)}")

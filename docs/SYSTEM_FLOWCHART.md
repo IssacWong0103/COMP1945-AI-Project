@@ -120,7 +120,7 @@ flowchart TB
 
     subgraph OFF["① OFFLINE · FASHION DB + CAPTIONING PIPELINE"]
         direction TB
-        S1["Retailer model photos<br/>Uniqlo committed · Zara URL manifest + script · H&M · GU"]
+        S1["Retailer model photos<br/>H&M · Uniqlo · GU committed"]
         S2["Categorized folders<br/>Fashion_DB / brand / style"]
         S3["QA + export<br/>Fashion DB - Sorted + manifest.jsonl<br/>id · exportPath · sex · fashionType · brand · sha256"]
         S4["caption_fashion_db.py<br/>--check · --trial · --run · --verify"]
@@ -195,7 +195,7 @@ flowchart TB
 
 | Stage | Input | Transformation | Output / sink |
 |-------|-------|----------------|---------------|
-| ① Image sourcing | Retailer pages / URL manifest | Download + categorize by style folder | `Fashion_DB/{brand}/{style}/*.jpg` |
+| ① Image sourcing | Retailer pages | Download + categorize by style folder | `Fashion_DB/{brand}/{style}/*.jpg` |
 | ① QA + export | Categorized images | Integrity check, manifest generation | `Fashion DB - Sorted/` + `manifest.jsonl` |
 | ① Captioning | Model photo | `caption_fashion_db.py` base64-encodes the image and sends it to DeepSeek Flash with a strict JSON prompt | one caption line in `captions.jsonl` |
 | ① Caption record | VLM JSON | Normalized schema: `descriptionObserved`, `garments[]`, `styleSuggestionsInferred`, `searchTextObserved`, `uncertainties` | `captions/*.json` + `progress.json` + `run_metadata.json` |
@@ -210,8 +210,7 @@ flowchart TB
 - `fashion_db_index.json` is a legacy indexer artifact (`scripts/index_fashion_db.py`);
   the live retrieval path is `captions.jsonl` → `fashion_index.py`, with
   `reference_outfits.json` as the no-captions fallback. The live caption file
-  is H&M + Uniqlo + GU (693 rows). Zara photos exist in `Fashion_DB/` but are
-  not in `captions.jsonl`.
+  is H&M + Uniqlo + GU (693 rows).
 - Wardrobe uploads do **not** degrade to filename/color heuristics. No DeepSeek
   key or a failed screen → HTTP 503, photo deleted. Heuristics only fill
   missing tag fields after a successful screen.

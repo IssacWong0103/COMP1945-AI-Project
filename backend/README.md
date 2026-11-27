@@ -43,7 +43,7 @@ Frontend (Vite) should proxy `/api` to this origin. CORS allows `http://localhos
 python scripts/index_fashion_db.py
 ```
 
-Writes `app/data/fashion_db_index.json` from Uniqlo/Zara folder names. Recommendation already works from the seeded `app/data/reference_outfits.json`.
+Writes `app/data/fashion_db_index.json` from GU/H&M/Uniqlo folder names. Recommendation already works from the seeded `app/data/reference_outfits.json`.
 
 ## Contract
 

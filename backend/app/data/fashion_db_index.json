@@ -1,5 +1,5279 @@
 [
   {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_men_052040_first.jpg",
+    "file": "bottoms_men_052040_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_men_052040_other1.jpg",
+    "file": "bottoms_men_052040_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_men_052041_first.jpg",
+    "file": "bottoms_men_052041_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_men_052041_other1.jpg",
+    "file": "bottoms_men_052041_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_men_052373_first.jpg",
+    "file": "bottoms_men_052373_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_men_052373_other1.jpg",
+    "file": "bottoms_men_052373_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_men_052601_first.jpg",
+    "file": "bottoms_men_052601_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_men_052601_other1.jpg",
+    "file": "bottoms_men_052601_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052206_first.jpg",
+    "file": "bottoms_women_052206_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052206_other1.jpg",
+    "file": "bottoms_women_052206_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052241_first.jpg",
+    "file": "bottoms_women_052241_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052241_other1.jpg",
+    "file": "bottoms_women_052241_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052245_first.jpg",
+    "file": "bottoms_women_052245_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052245_other1.jpg",
+    "file": "bottoms_women_052245_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052247_first.jpg",
+    "file": "bottoms_women_052247_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052247_other1.jpg",
+    "file": "bottoms_women_052247_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052248_first.jpg",
+    "file": "bottoms_women_052248_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052248_other1.jpg",
+    "file": "bottoms_women_052248_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052256_first.jpg",
+    "file": "bottoms_women_052256_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052256_other1.jpg",
+    "file": "bottoms_women_052256_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052526_first.jpg",
+    "file": "bottoms_women_052526_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052526_other1.jpg",
+    "file": "bottoms_women_052526_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052657_first.jpg",
+    "file": "bottoms_women_052657_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_052657_other1.jpg",
+    "file": "bottoms_women_052657_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_053218_first.jpg",
+    "file": "bottoms_women_053218_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_053218_other1.jpg",
+    "file": "bottoms_women_053218_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_053219_first.jpg",
+    "file": "bottoms_women_053219_first.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/GU/Bottoms/bottoms_women_053219_other1.jpg",
+    "file": "bottoms_women_053219_other1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052273_first.jpg",
+    "file": "shirts_women_052273_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052273_other1.jpg",
+    "file": "shirts_women_052273_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052276_first.jpg",
+    "file": "shirts_women_052276_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052276_other1.jpg",
+    "file": "shirts_women_052276_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052280_first.jpg",
+    "file": "shirts_women_052280_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052280_other1.jpg",
+    "file": "shirts_women_052280_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052310_first.jpg",
+    "file": "shirts_women_052310_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052310_other1.jpg",
+    "file": "shirts_women_052310_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052318_first.jpg",
+    "file": "shirts_women_052318_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052318_other1.jpg",
+    "file": "shirts_women_052318_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052485_first.jpg",
+    "file": "shirts_women_052485_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052485_other1.jpg",
+    "file": "shirts_women_052485_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052505_first.jpg",
+    "file": "shirts_women_052505_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052505_other1.jpg",
+    "file": "shirts_women_052505_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052618_first.jpg",
+    "file": "shirts_women_052618_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052618_other1.jpg",
+    "file": "shirts_women_052618_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052969_first.jpg",
+    "file": "shirts_women_052969_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_052969_other1.jpg",
+    "file": "shirts_women_052969_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_053056_first.jpg",
+    "file": "shirts_women_053056_first.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/GU/Business_Smart/shirts_women_053056_other1.jpg",
+    "file": "shirts_women_053056_other1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_men_052771_first.jpg",
+    "file": "knit_men_052771_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_men_052771_other1.jpg",
+    "file": "knit_men_052771_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_men_053062_first.jpg",
+    "file": "knit_men_053062_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_men_053062_other1.jpg",
+    "file": "knit_men_053062_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_men_053131_first.jpg",
+    "file": "knit_men_053131_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_men_053131_other1.jpg",
+    "file": "knit_men_053131_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_men_053188_first.jpg",
+    "file": "knit_men_053188_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_men_053188_other1.jpg",
+    "file": "knit_men_053188_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053256_first.jpg",
+    "file": "knit_women_053256_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053256_other1.jpg",
+    "file": "knit_women_053256_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053259_first.jpg",
+    "file": "knit_women_053259_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053259_other1.jpg",
+    "file": "knit_women_053259_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053260_first.jpg",
+    "file": "knit_women_053260_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053260_other1.jpg",
+    "file": "knit_women_053260_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053262_first.jpg",
+    "file": "knit_women_053262_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053262_other1.jpg",
+    "file": "knit_women_053262_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053265_first.jpg",
+    "file": "knit_women_053265_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053265_other1.jpg",
+    "file": "knit_women_053265_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053276_first.jpg",
+    "file": "knit_women_053276_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053276_other1.jpg",
+    "file": "knit_women_053276_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053281_first.jpg",
+    "file": "knit_women_053281_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053281_other1.jpg",
+    "file": "knit_women_053281_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053356_first.jpg",
+    "file": "knit_women_053356_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053356_other1.jpg",
+    "file": "knit_women_053356_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053357_first.jpg",
+    "file": "knit_women_053357_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053357_other1.jpg",
+    "file": "knit_women_053357_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053398_first.jpg",
+    "file": "knit_women_053398_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/knit_women_053398_other1.jpg",
+    "file": "knit_women_053398_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/sweats_women_052853_first.jpg",
+    "file": "sweats_women_052853_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/sweats_women_052853_other1.jpg",
+    "file": "sweats_women_052853_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/sweats_women_053285_first.jpg",
+    "file": "sweats_women_053285_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/sweats_women_053285_other1.jpg",
+    "file": "sweats_women_053285_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_men_053378_first.jpg",
+    "file": "tops_men_053378_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_men_053378_other1.jpg",
+    "file": "tops_men_053378_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_men_053379_first.jpg",
+    "file": "tops_men_053379_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_men_053379_other1.jpg",
+    "file": "tops_men_053379_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053252_first.jpg",
+    "file": "tops_women_053252_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053252_other1.jpg",
+    "file": "tops_women_053252_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053273_first.jpg",
+    "file": "tops_women_053273_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053273_other1.jpg",
+    "file": "tops_women_053273_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053277_first.jpg",
+    "file": "tops_women_053277_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053277_other1.jpg",
+    "file": "tops_women_053277_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053280_first.jpg",
+    "file": "tops_women_053280_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053280_other1.jpg",
+    "file": "tops_women_053280_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053365_first.jpg",
+    "file": "tops_women_053365_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053365_other1.jpg",
+    "file": "tops_women_053365_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053366_first.jpg",
+    "file": "tops_women_053366_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053366_other1.jpg",
+    "file": "tops_women_053366_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053369_first.jpg",
+    "file": "tops_women_053369_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053369_other1.jpg",
+    "file": "tops_women_053369_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053380_first.jpg",
+    "file": "tops_women_053380_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053380_other1.jpg",
+    "file": "tops_women_053380_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053381_first.jpg",
+    "file": "tops_women_053381_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/GU/Casual/tops_women_053381_other1.jpg",
+    "file": "tops_women_053381_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052487_first.jpg",
+    "file": "skirts_women_052487_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052487_other1.jpg",
+    "file": "skirts_women_052487_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052519_first.jpg",
+    "file": "skirts_women_052519_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052519_other1.jpg",
+    "file": "skirts_women_052519_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052737_first.jpg",
+    "file": "skirts_women_052737_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052737_other1.jpg",
+    "file": "skirts_women_052737_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052738_first.jpg",
+    "file": "skirts_women_052738_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052738_other1.jpg",
+    "file": "skirts_women_052738_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052741_first.jpg",
+    "file": "skirts_women_052741_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052741_other1.jpg",
+    "file": "skirts_women_052741_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052745_first.jpg",
+    "file": "skirts_women_052745_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052745_other1.jpg",
+    "file": "skirts_women_052745_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052839_first.jpg",
+    "file": "skirts_women_052839_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052839_other1.jpg",
+    "file": "skirts_women_052839_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052856_first.jpg",
+    "file": "skirts_women_052856_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_052856_other1.jpg",
+    "file": "skirts_women_052856_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_053146_first.jpg",
+    "file": "skirts_women_053146_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_053146_other1.jpg",
+    "file": "skirts_women_053146_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_053169_first.jpg",
+    "file": "skirts_women_053169_first.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/GU/Formal_Dress/skirts_women_053169_other1.jpg",
+    "file": "skirts_women_053169_other1.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053251_first.jpg",
+    "file": "lounge_men_053251_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053251_other1.jpg",
+    "file": "lounge_men_053251_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053254_first.jpg",
+    "file": "lounge_men_053254_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053254_other1.jpg",
+    "file": "lounge_men_053254_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053279_first.jpg",
+    "file": "lounge_men_053279_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053279_other1.jpg",
+    "file": "lounge_men_053279_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053367_first.jpg",
+    "file": "lounge_men_053367_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053367_other1.jpg",
+    "file": "lounge_men_053367_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053368_first.jpg",
+    "file": "lounge_men_053368_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053368_other1.jpg",
+    "file": "lounge_men_053368_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053370_first.jpg",
+    "file": "lounge_men_053370_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053370_other1.jpg",
+    "file": "lounge_men_053370_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053400_first.jpg",
+    "file": "lounge_men_053400_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053400_other1.jpg",
+    "file": "lounge_men_053400_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053401_first.jpg",
+    "file": "lounge_men_053401_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053401_other1.jpg",
+    "file": "lounge_men_053401_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053402_first.jpg",
+    "file": "lounge_men_053402_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053402_other1.jpg",
+    "file": "lounge_men_053402_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053403_first.jpg",
+    "file": "lounge_men_053403_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_men_053403_other1.jpg",
+    "file": "lounge_men_053403_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_women_053258_first.jpg",
+    "file": "lounge_women_053258_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_women_053258_other1.jpg",
+    "file": "lounge_women_053258_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_women_053358_first.jpg",
+    "file": "lounge_women_053358_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_women_053358_other1.jpg",
+    "file": "lounge_women_053358_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_women_053359_first.jpg",
+    "file": "lounge_women_053359_first.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/GU/Loungewear/lounge_women_053359_other1.jpg",
+    "file": "lounge_women_053359_other1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_052917_first.jpg",
+    "file": "outerwear_men_052917_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_052917_other1.jpg",
+    "file": "outerwear_men_052917_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_052938_first.jpg",
+    "file": "outerwear_men_052938_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_052938_other1.jpg",
+    "file": "outerwear_men_052938_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_052970_first.jpg",
+    "file": "outerwear_men_052970_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_052970_other1.jpg",
+    "file": "outerwear_men_052970_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_052991_first.jpg",
+    "file": "outerwear_men_052991_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_052991_other1.jpg",
+    "file": "outerwear_men_052991_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053064_first.jpg",
+    "file": "outerwear_men_053064_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053064_other1.jpg",
+    "file": "outerwear_men_053064_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053141_first.jpg",
+    "file": "outerwear_men_053141_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053141_other1.jpg",
+    "file": "outerwear_men_053141_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053313_first.jpg",
+    "file": "outerwear_men_053313_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053313_other1.jpg",
+    "file": "outerwear_men_053313_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053317_first.jpg",
+    "file": "outerwear_men_053317_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053317_other1.jpg",
+    "file": "outerwear_men_053317_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053382_first.jpg",
+    "file": "outerwear_men_053382_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_men_053382_other1.jpg",
+    "file": "outerwear_men_053382_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052743_first.jpg",
+    "file": "outerwear_women_052743_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052743_other1.jpg",
+    "file": "outerwear_women_052743_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052744_first.jpg",
+    "file": "outerwear_women_052744_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052744_other1.jpg",
+    "file": "outerwear_women_052744_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052748_first.jpg",
+    "file": "outerwear_women_052748_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052748_other1.jpg",
+    "file": "outerwear_women_052748_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052750_first.jpg",
+    "file": "outerwear_women_052750_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052750_other1.jpg",
+    "file": "outerwear_women_052750_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052989_first.jpg",
+    "file": "outerwear_women_052989_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_052989_other1.jpg",
+    "file": "outerwear_women_052989_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053085_first.jpg",
+    "file": "outerwear_women_053085_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053085_other1.jpg",
+    "file": "outerwear_women_053085_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053128_first.jpg",
+    "file": "outerwear_women_053128_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053128_other1.jpg",
+    "file": "outerwear_women_053128_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053178_first.jpg",
+    "file": "outerwear_women_053178_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053178_other1.jpg",
+    "file": "outerwear_women_053178_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053407_first.jpg",
+    "file": "outerwear_women_053407_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053407_other1.jpg",
+    "file": "outerwear_women_053407_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053431_first.jpg",
+    "file": "outerwear_women_053431_first.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "GU",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/GU/Outerwear/outerwear_women_053431_other1.jpg",
+    "file": "outerwear_women_053431_other1.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1298456020_5af64a57.jpg",
+    "file": "men_en_hk_1298456020_5af64a57.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1314830001_e8a18d3d.jpg",
+    "file": "men_en_hk_1314830001_e8a18d3d.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1315450001_848700cc.jpg",
+    "file": "men_en_hk_1315450001_848700cc.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1316674005_5a2ea846.jpg",
+    "file": "men_en_hk_1316674005_5a2ea846.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1323041002_352fd0f5.jpg",
+    "file": "men_en_hk_1323041002_352fd0f5.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1323820005_2248d1bc.jpg",
+    "file": "men_en_hk_1323820005_2248d1bc.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1334776001_3972a2e7.jpg",
+    "file": "men_en_hk_1334776001_3972a2e7.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1342242003_b1c2a255.jpg",
+    "file": "men_en_hk_1342242003_b1c2a255.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1345642005_be65a057.jpg",
+    "file": "men_en_hk_1345642005_be65a057.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/men_en_hk_1352307002_23af2e82.jpg",
+    "file": "men_en_hk_1352307002_23af2e82.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/women_en_hk_1324738002_996d274f.jpg",
+    "file": "women_en_hk_1324738002_996d274f.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/women_en_hk_1324738003_914b4c7c.jpg",
+    "file": "women_en_hk_1324738003_914b4c7c.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Athletic_Sport",
+    "path": "Fashion_DB/H&M/Athletic_Sport/women_en_hk_1335829002_6c416cb2.jpg",
+    "file": "women_en_hk_1335829002_6c416cb2.jpg",
+    "category": "top",
+    "style": "sporty",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1253406004_323350bf.jpg",
+    "file": "men_en_hk_1253406004_323350bf.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1299303004_555f6520.jpg",
+    "file": "men_en_hk_1299303004_555f6520.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1315981009_ba16c981.jpg",
+    "file": "men_en_hk_1315981009_ba16c981.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1315984014_2743d15e.jpg",
+    "file": "men_en_hk_1315984014_2743d15e.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1318668001_9e21564c.jpg",
+    "file": "men_en_hk_1318668001_9e21564c.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1319800001_b59a129f.jpg",
+    "file": "men_en_hk_1319800001_b59a129f.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1321158001_67127cad.jpg",
+    "file": "men_en_hk_1321158001_67127cad.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1322170002_a60c97e0.jpg",
+    "file": "men_en_hk_1322170002_a60c97e0.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1322179005_102e2942.jpg",
+    "file": "men_en_hk_1322179005_102e2942.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1326519001_7a4368a2.jpg",
+    "file": "men_en_hk_1326519001_7a4368a2.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1331155001_ac7307a8.jpg",
+    "file": "men_en_hk_1331155001_ac7307a8.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1331155004_1776cc69.jpg",
+    "file": "men_en_hk_1331155004_1776cc69.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1331155006_8377999c.jpg",
+    "file": "men_en_hk_1331155006_8377999c.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1331630007_f8b3103f.jpg",
+    "file": "men_en_hk_1331630007_f8b3103f.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1331631004_b562ab2b.jpg",
+    "file": "men_en_hk_1331631004_b562ab2b.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1331632005_fbaaff8b.jpg",
+    "file": "men_en_hk_1331632005_fbaaff8b.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1331955001_b6ae313a.jpg",
+    "file": "men_en_hk_1331955001_b6ae313a.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1332024004_82a4843f.jpg",
+    "file": "men_en_hk_1332024004_82a4843f.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1332146002_a9a48820.jpg",
+    "file": "men_en_hk_1332146002_a9a48820.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1339821001_b0767fd6.jpg",
+    "file": "men_en_hk_1339821001_b0767fd6.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1340534001_08ba16ab.jpg",
+    "file": "men_en_hk_1340534001_08ba16ab.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1341396001_fa8e8c7d.jpg",
+    "file": "men_en_hk_1341396001_fa8e8c7d.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1341400004_7f3df2f5.jpg",
+    "file": "men_en_hk_1341400004_7f3df2f5.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1342134001_0b1d86c3.jpg",
+    "file": "men_en_hk_1342134001_0b1d86c3.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1343099002_20cbb39f.jpg",
+    "file": "men_en_hk_1343099002_20cbb39f.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1345380003_bd5a4e2d.jpg",
+    "file": "men_en_hk_1345380003_bd5a4e2d.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1345557001_584fa2b5.jpg",
+    "file": "men_en_hk_1345557001_584fa2b5.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1345649001_b16eb23d.jpg",
+    "file": "men_en_hk_1345649001_b16eb23d.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1345679001_3a0d5441.jpg",
+    "file": "men_en_hk_1345679001_3a0d5441.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1348712001_4f2061d8.jpg",
+    "file": "men_en_hk_1348712001_4f2061d8.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1350111001_950c1b95.jpg",
+    "file": "men_en_hk_1350111001_950c1b95.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1351583001_a04b7804.jpg",
+    "file": "men_en_hk_1351583001_a04b7804.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1355578002_abb53fb2.jpg",
+    "file": "men_en_hk_1355578002_abb53fb2.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1358315002_12678384.jpg",
+    "file": "men_en_hk_1358315002_12678384.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1364624001_97676d22.jpg",
+    "file": "men_en_hk_1364624001_97676d22.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/men_en_hk_1372133002_6e7cf7de.jpg",
+    "file": "men_en_hk_1372133002_6e7cf7de.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1217677017_590158ab.jpg",
+    "file": "women_en_hk_1217677017_590158ab.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1259065022_2f63fb8d.jpg",
+    "file": "women_en_hk_1259065022_2f63fb8d.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1316968002_8c2da711.jpg",
+    "file": "women_en_hk_1316968002_8c2da711.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1324361001_5eaf0b42.jpg",
+    "file": "women_en_hk_1324361001_5eaf0b42.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1329335004_82519044.jpg",
+    "file": "women_en_hk_1329335004_82519044.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1329916001_5f104cf3.jpg",
+    "file": "women_en_hk_1329916001_5f104cf3.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1332883003_d456daa1.jpg",
+    "file": "women_en_hk_1332883003_d456daa1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1334092004_146deab9.jpg",
+    "file": "women_en_hk_1334092004_146deab9.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1334196001_d0505aa8.jpg",
+    "file": "women_en_hk_1334196001_d0505aa8.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1336373001_65008eb3.jpg",
+    "file": "women_en_hk_1336373001_65008eb3.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1336845001_9a101cb7.jpg",
+    "file": "women_en_hk_1336845001_9a101cb7.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1340886003_f0ed5cc6.jpg",
+    "file": "women_en_hk_1340886003_f0ed5cc6.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1342231001_c343e036.jpg",
+    "file": "women_en_hk_1342231001_c343e036.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1346445001_30caf4c9.jpg",
+    "file": "women_en_hk_1346445001_30caf4c9.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1346891002_5a681647.jpg",
+    "file": "women_en_hk_1346891002_5a681647.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1351585003_3538a26c.jpg",
+    "file": "women_en_hk_1351585003_3538a26c.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1352810001_c7b436a9.jpg",
+    "file": "women_en_hk_1352810001_c7b436a9.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1353714005_3c1945a1.jpg",
+    "file": "women_en_hk_1353714005_3c1945a1.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1355634001_1b37654a.jpg",
+    "file": "women_en_hk_1355634001_1b37654a.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1356482001_089b5a83.jpg",
+    "file": "women_en_hk_1356482001_089b5a83.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1360795005_42e6ec62.jpg",
+    "file": "women_en_hk_1360795005_42e6ec62.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1362514001_69d70729.jpg",
+    "file": "women_en_hk_1362514001_69d70729.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1363897001_0d4d69e6.jpg",
+    "file": "women_en_hk_1363897001_0d4d69e6.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1366334001_b3cf6936.jpg",
+    "file": "women_en_hk_1366334001_b3cf6936.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1369438001_12ab87db.jpg",
+    "file": "women_en_hk_1369438001_12ab87db.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1370572001_c14bb469.jpg",
+    "file": "women_en_hk_1370572001_c14bb469.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Bottoms",
+    "path": "Fashion_DB/H&M/Bottoms/women_en_hk_1372856001_822a9878.jpg",
+    "file": "women_en_hk_1372856001_822a9878.jpg",
+    "category": "bottom",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1242812001_4868ce1d.jpg",
+    "file": "men_en_hk_1242812001_4868ce1d.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1242812008_a6622695.jpg",
+    "file": "men_en_hk_1242812008_a6622695.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1242812049_00881220.jpg",
+    "file": "men_en_hk_1242812049_00881220.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1253395028_385aab12.jpg",
+    "file": "men_en_hk_1253395028_385aab12.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1257417011_c3893cd9.jpg",
+    "file": "men_en_hk_1257417011_c3893cd9.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1257590002_34d5756b.jpg",
+    "file": "men_en_hk_1257590002_34d5756b.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1258906006_5f619d01.jpg",
+    "file": "men_en_hk_1258906006_5f619d01.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1258906008_5bc0a81f.jpg",
+    "file": "men_en_hk_1258906008_5bc0a81f.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1274628012_a9acdfe5.jpg",
+    "file": "men_en_hk_1274628012_a9acdfe5.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1281852007_da587e6f.jpg",
+    "file": "men_en_hk_1281852007_da587e6f.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1285754006_769ce8c4.jpg",
+    "file": "men_en_hk_1285754006_769ce8c4.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1285755005_e9ef6322.jpg",
+    "file": "men_en_hk_1285755005_e9ef6322.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1303296002_ea28e074.jpg",
+    "file": "men_en_hk_1303296002_ea28e074.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1308070001_a7a75f48.jpg",
+    "file": "men_en_hk_1308070001_a7a75f48.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1308189002_5849f0d7.jpg",
+    "file": "men_en_hk_1308189002_5849f0d7.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1308196002_5ec0cab8.jpg",
+    "file": "men_en_hk_1308196002_5ec0cab8.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1311048002_742c0d7e.jpg",
+    "file": "men_en_hk_1311048002_742c0d7e.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1316752016_719a24da.jpg",
+    "file": "men_en_hk_1316752016_719a24da.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1332595002_7d702d94.jpg",
+    "file": "men_en_hk_1332595002_7d702d94.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1340240001_710d8891.jpg",
+    "file": "men_en_hk_1340240001_710d8891.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1340242002_0275e08e.jpg",
+    "file": "men_en_hk_1340242002_0275e08e.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1340612001_15f623dc.jpg",
+    "file": "men_en_hk_1340612001_15f623dc.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1343826001_68556216.jpg",
+    "file": "men_en_hk_1343826001_68556216.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1344800002_72ea8339.jpg",
+    "file": "men_en_hk_1344800002_72ea8339.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1345055002_491f793e.jpg",
+    "file": "men_en_hk_1345055002_491f793e.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1345081001_eecc1d53.jpg",
+    "file": "men_en_hk_1345081001_eecc1d53.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1346869001_e548f506.jpg",
+    "file": "men_en_hk_1346869001_e548f506.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1346872001_0ff0fb27.jpg",
+    "file": "men_en_hk_1346872001_0ff0fb27.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1346872002_7bb949c5.jpg",
+    "file": "men_en_hk_1346872002_7bb949c5.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1347715002_aad0183d.jpg",
+    "file": "men_en_hk_1347715002_aad0183d.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1349822001_0fc5bce7.jpg",
+    "file": "men_en_hk_1349822001_0fc5bce7.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1350457001_540a9394.jpg",
+    "file": "men_en_hk_1350457001_540a9394.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1351270003_5c35f148.jpg",
+    "file": "men_en_hk_1351270003_5c35f148.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1351570001_575c71dc.jpg",
+    "file": "men_en_hk_1351570001_575c71dc.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1352970001_1aa90cfc.jpg",
+    "file": "men_en_hk_1352970001_1aa90cfc.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1357392001_c6485141.jpg",
+    "file": "men_en_hk_1357392001_c6485141.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1360546001_0896f540.jpg",
+    "file": "men_en_hk_1360546001_0896f540.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1360555001_358bf9e9.jpg",
+    "file": "men_en_hk_1360555001_358bf9e9.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1362468001_d7e3ac55.jpg",
+    "file": "men_en_hk_1362468001_d7e3ac55.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1362680002_ea3dbec2.jpg",
+    "file": "men_en_hk_1362680002_ea3dbec2.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1370039002_d65b314d.jpg",
+    "file": "men_en_hk_1370039002_d65b314d.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/men_en_hk_1370411002_361a2460.jpg",
+    "file": "men_en_hk_1370411002_361a2460.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1290715004_884cada4.jpg",
+    "file": "women_en_hk_1290715004_884cada4.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1295947001_50ed933c.jpg",
+    "file": "women_en_hk_1295947001_50ed933c.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1313695002_3cf2c9f3.jpg",
+    "file": "women_en_hk_1313695002_3cf2c9f3.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1318831007_0fa93a17.jpg",
+    "file": "women_en_hk_1318831007_0fa93a17.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1328318001_f6ca2790.jpg",
+    "file": "women_en_hk_1328318001_f6ca2790.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1329859001_92490352.jpg",
+    "file": "women_en_hk_1329859001_92490352.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1335728001_7cd8d29a.jpg",
+    "file": "women_en_hk_1335728001_7cd8d29a.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1338329002_949c0387.jpg",
+    "file": "women_en_hk_1338329002_949c0387.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1340897002_736d01aa.jpg",
+    "file": "women_en_hk_1340897002_736d01aa.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1340947001_e2aa0fd0.jpg",
+    "file": "women_en_hk_1340947001_e2aa0fd0.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1343866001_d1d82fc1.jpg",
+    "file": "women_en_hk_1343866001_d1d82fc1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1346992003_6723d5c3.jpg",
+    "file": "women_en_hk_1346992003_6723d5c3.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1348177007_60715eac.jpg",
+    "file": "women_en_hk_1348177007_60715eac.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1349617001_033e83be.jpg",
+    "file": "women_en_hk_1349617001_033e83be.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1351827001_d382aa53.jpg",
+    "file": "women_en_hk_1351827001_d382aa53.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1355149001_00ec1822.jpg",
+    "file": "women_en_hk_1355149001_00ec1822.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1355325001_d9f91d6b.jpg",
+    "file": "women_en_hk_1355325001_d9f91d6b.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1357003002_4bba2222.jpg",
+    "file": "women_en_hk_1357003002_4bba2222.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1360457002_7faa7be5.jpg",
+    "file": "women_en_hk_1360457002_7faa7be5.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1361329001_a5cdb42a.jpg",
+    "file": "women_en_hk_1361329001_a5cdb42a.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1363311002_876331d1.jpg",
+    "file": "women_en_hk_1363311002_876331d1.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Business_Smart",
+    "path": "Fashion_DB/H&M/Business_Smart/women_en_hk_1368021001_11d53d73.jpg",
+    "file": "women_en_hk_1368021001_11d53d73.jpg",
+    "category": "top",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_0685816315_4db4596f.jpg",
+    "file": "men_en_hk_0685816315_4db4596f.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1158014029_eb22b9f1.jpg",
+    "file": "men_en_hk_1158014029_eb22b9f1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1285128001_1e3e5037.jpg",
+    "file": "men_en_hk_1285128001_1e3e5037.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1288285005_79f2af1b.jpg",
+    "file": "men_en_hk_1288285005_79f2af1b.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1288366003_6586f620.jpg",
+    "file": "men_en_hk_1288366003_6586f620.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1289456022_daa1bf7e.jpg",
+    "file": "men_en_hk_1289456022_daa1bf7e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1307966001_56784c3c.jpg",
+    "file": "men_en_hk_1307966001_56784c3c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1307966003_29521c32.jpg",
+    "file": "men_en_hk_1307966003_29521c32.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1307967004_437ea2b4.jpg",
+    "file": "men_en_hk_1307967004_437ea2b4.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1309319017_77c0dacf.jpg",
+    "file": "men_en_hk_1309319017_77c0dacf.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1313925013_89b0b1c3.jpg",
+    "file": "men_en_hk_1313925013_89b0b1c3.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1319797004_ed94419d.jpg",
+    "file": "men_en_hk_1319797004_ed94419d.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1320411001_779f824a.jpg",
+    "file": "men_en_hk_1320411001_779f824a.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1321643009_3514a70e.jpg",
+    "file": "men_en_hk_1321643009_3514a70e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1321901002_6a42d928.jpg",
+    "file": "men_en_hk_1321901002_6a42d928.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1325723001_5797e280.jpg",
+    "file": "men_en_hk_1325723001_5797e280.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1326433001_52a30675.jpg",
+    "file": "men_en_hk_1326433001_52a30675.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1334329002_da07910c.jpg",
+    "file": "men_en_hk_1334329002_da07910c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1336558004_8c01df92.jpg",
+    "file": "men_en_hk_1336558004_8c01df92.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1337001006_a65effc0.jpg",
+    "file": "men_en_hk_1337001006_a65effc0.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1340231001_1db1b930.jpg",
+    "file": "men_en_hk_1340231001_1db1b930.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1341526009_d297934c.jpg",
+    "file": "men_en_hk_1341526009_d297934c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1341528001_79b4357e.jpg",
+    "file": "men_en_hk_1341528001_79b4357e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1341528003_f3d94b9a.jpg",
+    "file": "men_en_hk_1341528003_f3d94b9a.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1341528004_382d5238.jpg",
+    "file": "men_en_hk_1341528004_382d5238.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1341533006_94f652a4.jpg",
+    "file": "men_en_hk_1341533006_94f652a4.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1341620005_4b3bad6c.jpg",
+    "file": "men_en_hk_1341620005_4b3bad6c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1341640001_03d42b4e.jpg",
+    "file": "men_en_hk_1341640001_03d42b4e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1343236001_bedf1f89.jpg",
+    "file": "men_en_hk_1343236001_bedf1f89.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1346532001_24709375.jpg",
+    "file": "men_en_hk_1346532001_24709375.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1346647002_232663b2.jpg",
+    "file": "men_en_hk_1346647002_232663b2.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1351218003_fbb27db2.jpg",
+    "file": "men_en_hk_1351218003_fbb27db2.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1351219001_4c855e85.jpg",
+    "file": "men_en_hk_1351219001_4c855e85.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1351353001_931d5898.jpg",
+    "file": "men_en_hk_1351353001_931d5898.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1351353002_9b82764a.jpg",
+    "file": "men_en_hk_1351353002_9b82764a.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1352394002_ca20bdaf.jpg",
+    "file": "men_en_hk_1352394002_ca20bdaf.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1352899001_45a185bb.jpg",
+    "file": "men_en_hk_1352899001_45a185bb.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1353256002_7a7fc6a9.jpg",
+    "file": "men_en_hk_1353256002_7a7fc6a9.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1353257002_376d7fe4.jpg",
+    "file": "men_en_hk_1353257002_376d7fe4.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1353333002_b921e322.jpg",
+    "file": "men_en_hk_1353333002_b921e322.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1353406001_f11d8bee.jpg",
+    "file": "men_en_hk_1353406001_f11d8bee.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1355577001_05126e70.jpg",
+    "file": "men_en_hk_1355577001_05126e70.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1355789001_872ee02d.jpg",
+    "file": "men_en_hk_1355789001_872ee02d.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1355794002_eabe9a01.jpg",
+    "file": "men_en_hk_1355794002_eabe9a01.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1355834002_a2445fbd.jpg",
+    "file": "men_en_hk_1355834002_a2445fbd.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1358228001_01bfb0fd.jpg",
+    "file": "men_en_hk_1358228001_01bfb0fd.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1359103002_9b22c55c.jpg",
+    "file": "men_en_hk_1359103002_9b22c55c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1360412001_5ba2ce33.jpg",
+    "file": "men_en_hk_1360412001_5ba2ce33.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1363604001_f9a73fd8.jpg",
+    "file": "men_en_hk_1363604001_f9a73fd8.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1373169001_be1c76b9.jpg",
+    "file": "men_en_hk_1373169001_be1c76b9.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/men_en_hk_1373169002_8d73fb68.jpg",
+    "file": "men_en_hk_1373169002_8d73fb68.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_0579541001_95324859.jpg",
+    "file": "women_en_hk_0579541001_95324859.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1195866015_6749fc64.jpg",
+    "file": "women_en_hk_1195866015_6749fc64.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1251491007_3a6bdfc3.jpg",
+    "file": "women_en_hk_1251491007_3a6bdfc3.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1260797001_f653c997.jpg",
+    "file": "women_en_hk_1260797001_f653c997.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1283256008_46da94ae.jpg",
+    "file": "women_en_hk_1283256008_46da94ae.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1287802001_7bae4417.jpg",
+    "file": "women_en_hk_1287802001_7bae4417.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1313428001_c775a8e1.jpg",
+    "file": "women_en_hk_1313428001_c775a8e1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1315602005_138fc572.jpg",
+    "file": "women_en_hk_1315602005_138fc572.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1316754001_4ca1e7c1.jpg",
+    "file": "women_en_hk_1316754001_4ca1e7c1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1320208001_c5167bf0.jpg",
+    "file": "women_en_hk_1320208001_c5167bf0.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1322272001_7edfa2f4.jpg",
+    "file": "women_en_hk_1322272001_7edfa2f4.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1322351001_d4ab5e5e.jpg",
+    "file": "women_en_hk_1322351001_d4ab5e5e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1322417006_672ff45a.jpg",
+    "file": "women_en_hk_1322417006_672ff45a.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1322420001_ef15f552.jpg",
+    "file": "women_en_hk_1322420001_ef15f552.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1322561001_611b742a.jpg",
+    "file": "women_en_hk_1322561001_611b742a.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1323027003_190942bb.jpg",
+    "file": "women_en_hk_1323027003_190942bb.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1324103002_8d956e5e.jpg",
+    "file": "women_en_hk_1324103002_8d956e5e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1325842002_42a07fb5.jpg",
+    "file": "women_en_hk_1325842002_42a07fb5.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1326738002_1bee49e6.jpg",
+    "file": "women_en_hk_1326738002_1bee49e6.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1327243001_90993585.jpg",
+    "file": "women_en_hk_1327243001_90993585.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1327308002_465d0c27.jpg",
+    "file": "women_en_hk_1327308002_465d0c27.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1327508001_c4882080.jpg",
+    "file": "women_en_hk_1327508001_c4882080.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1327833006_3a951f46.jpg",
+    "file": "women_en_hk_1327833006_3a951f46.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1329010002_9e30e609.jpg",
+    "file": "women_en_hk_1329010002_9e30e609.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1329010003_9c69752c.jpg",
+    "file": "women_en_hk_1329010003_9c69752c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1329550025_f9dbd7d8.jpg",
+    "file": "women_en_hk_1329550025_f9dbd7d8.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1330168007_c823e7f5.jpg",
+    "file": "women_en_hk_1330168007_c823e7f5.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1331148003_d748e9b6.jpg",
+    "file": "women_en_hk_1331148003_d748e9b6.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1331476002_ebd0ac1e.jpg",
+    "file": "women_en_hk_1331476002_ebd0ac1e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1331560004_bfe3d122.jpg",
+    "file": "women_en_hk_1331560004_bfe3d122.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1332120005_a55ea97e.jpg",
+    "file": "women_en_hk_1332120005_a55ea97e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1332998001_9c8e820a.jpg",
+    "file": "women_en_hk_1332998001_9c8e820a.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1333396002_e8bdc2df.jpg",
+    "file": "women_en_hk_1333396002_e8bdc2df.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1333553001_d02ec7a0.jpg",
+    "file": "women_en_hk_1333553001_d02ec7a0.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1336950001_2e80b204.jpg",
+    "file": "women_en_hk_1336950001_2e80b204.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1337754002_b90cb4ad.jpg",
+    "file": "women_en_hk_1337754002_b90cb4ad.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1337766004_f7dc07ff.jpg",
+    "file": "women_en_hk_1337766004_f7dc07ff.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1337827002_54fd2b86.jpg",
+    "file": "women_en_hk_1337827002_54fd2b86.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1338474001_fdb3838b.jpg",
+    "file": "women_en_hk_1338474001_fdb3838b.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1338802001_54181c90.jpg",
+    "file": "women_en_hk_1338802001_54181c90.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1338996003_08b16619.jpg",
+    "file": "women_en_hk_1338996003_08b16619.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1339867001_ca55627e.jpg",
+    "file": "women_en_hk_1339867001_ca55627e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1340035003_56f4c09f.jpg",
+    "file": "women_en_hk_1340035003_56f4c09f.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1340192001_2fb33116.jpg",
+    "file": "women_en_hk_1340192001_2fb33116.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1340491003_1b666268.jpg",
+    "file": "women_en_hk_1340491003_1b666268.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1341427001_d0a3863e.jpg",
+    "file": "women_en_hk_1341427001_d0a3863e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1342076001_ec3626bb.jpg",
+    "file": "women_en_hk_1342076001_ec3626bb.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1342295003_061c0079.jpg",
+    "file": "women_en_hk_1342295003_061c0079.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1342595003_875433eb.jpg",
+    "file": "women_en_hk_1342595003_875433eb.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1342611001_c64f8f4c.jpg",
+    "file": "women_en_hk_1342611001_c64f8f4c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1343346001_ee7c7964.jpg",
+    "file": "women_en_hk_1343346001_ee7c7964.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1343448003_175b3a53.jpg",
+    "file": "women_en_hk_1343448003_175b3a53.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1344014001_d7f4cec4.jpg",
+    "file": "women_en_hk_1344014001_d7f4cec4.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1344014002_f058328a.jpg",
+    "file": "women_en_hk_1344014002_f058328a.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1345188001_3371bfd5.jpg",
+    "file": "women_en_hk_1345188001_3371bfd5.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1345274001_e202743e.jpg",
+    "file": "women_en_hk_1345274001_e202743e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1345732003_6bcc9462.jpg",
+    "file": "women_en_hk_1345732003_6bcc9462.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1345782001_11331672.jpg",
+    "file": "women_en_hk_1345782001_11331672.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347084007_85117462.jpg",
+    "file": "women_en_hk_1347084007_85117462.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347084008_888b767c.jpg",
+    "file": "women_en_hk_1347084008_888b767c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347186005_484a53f7.jpg",
+    "file": "women_en_hk_1347186005_484a53f7.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347190002_7d3abcaf.jpg",
+    "file": "women_en_hk_1347190002_7d3abcaf.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347214001_65fa3162.jpg",
+    "file": "women_en_hk_1347214001_65fa3162.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347237001_cd48e67d.jpg",
+    "file": "women_en_hk_1347237001_cd48e67d.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347278003_94fb934c.jpg",
+    "file": "women_en_hk_1347278003_94fb934c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347493003_813985a1.jpg",
+    "file": "women_en_hk_1347493003_813985a1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347603002_fd6dbd9e.jpg",
+    "file": "women_en_hk_1347603002_fd6dbd9e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347779001_594b1cd6.jpg",
+    "file": "women_en_hk_1347779001_594b1cd6.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347852002_a33a9f58.jpg",
+    "file": "women_en_hk_1347852002_a33a9f58.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1347855001_31fe06d7.jpg",
+    "file": "women_en_hk_1347855001_31fe06d7.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1348335001_479f85cc.jpg",
+    "file": "women_en_hk_1348335001_479f85cc.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1348686002_8038fab8.jpg",
+    "file": "women_en_hk_1348686002_8038fab8.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1348993001_6386acf7.jpg",
+    "file": "women_en_hk_1348993001_6386acf7.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1348994002_1a947175.jpg",
+    "file": "women_en_hk_1348994002_1a947175.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1349088001_977f5d50.jpg",
+    "file": "women_en_hk_1349088001_977f5d50.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1349272001_bacc1369.jpg",
+    "file": "women_en_hk_1349272001_bacc1369.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1349402002_d7eecc7e.jpg",
+    "file": "women_en_hk_1349402002_d7eecc7e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1350096001_f8f83587.jpg",
+    "file": "women_en_hk_1350096001_f8f83587.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1350596001_9d2e7a0a.jpg",
+    "file": "women_en_hk_1350596001_9d2e7a0a.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1350807004_cf3e9582.jpg",
+    "file": "women_en_hk_1350807004_cf3e9582.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1350967001_9fd5336e.jpg",
+    "file": "women_en_hk_1350967001_9fd5336e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1351025003_7618d724.jpg",
+    "file": "women_en_hk_1351025003_7618d724.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1353042001_959fd350.jpg",
+    "file": "women_en_hk_1353042001_959fd350.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1353568002_04624e79.jpg",
+    "file": "women_en_hk_1353568002_04624e79.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1355267005_ae68df53.jpg",
+    "file": "women_en_hk_1355267005_ae68df53.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1356540001_dc21e749.jpg",
+    "file": "women_en_hk_1356540001_dc21e749.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1356540002_b79e0f8c.jpg",
+    "file": "women_en_hk_1356540002_b79e0f8c.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1358301002_a0f16af1.jpg",
+    "file": "women_en_hk_1358301002_a0f16af1.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1359577001_7d7ea611.jpg",
+    "file": "women_en_hk_1359577001_7d7ea611.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1359907001_6afcb052.jpg",
+    "file": "women_en_hk_1359907001_6afcb052.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1361453001_955f8adf.jpg",
+    "file": "women_en_hk_1361453001_955f8adf.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1361475001_37906310.jpg",
+    "file": "women_en_hk_1361475001_37906310.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1361559001_f59b4fe6.jpg",
+    "file": "women_en_hk_1361559001_f59b4fe6.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1361781001_ee687c2d.jpg",
+    "file": "women_en_hk_1361781001_ee687c2d.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1362332001_432721f2.jpg",
+    "file": "women_en_hk_1362332001_432721f2.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1363018001_99825725.jpg",
+    "file": "women_en_hk_1363018001_99825725.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1363169001_f63a1eaf.jpg",
+    "file": "women_en_hk_1363169001_f63a1eaf.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1363193001_d782f02e.jpg",
+    "file": "women_en_hk_1363193001_d782f02e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1363574002_0dbffcab.jpg",
+    "file": "women_en_hk_1363574002_0dbffcab.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1365133001_e7f20dc4.jpg",
+    "file": "women_en_hk_1365133001_e7f20dc4.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1365138001_08fdc943.jpg",
+    "file": "women_en_hk_1365138001_08fdc943.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1365243001_00a96b8e.jpg",
+    "file": "women_en_hk_1365243001_00a96b8e.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1365652001_6951c686.jpg",
+    "file": "women_en_hk_1365652001_6951c686.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1366846001_d33afaf2.jpg",
+    "file": "women_en_hk_1366846001_d33afaf2.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1367517001_e9adbb72.jpg",
+    "file": "women_en_hk_1367517001_e9adbb72.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1367772001_862bb173.jpg",
+    "file": "women_en_hk_1367772001_862bb173.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1375890001_662fd7bf.jpg",
+    "file": "women_en_hk_1375890001_662fd7bf.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1375890004_c42dc872.jpg",
+    "file": "women_en_hk_1375890004_c42dc872.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1375893003_edf455f0.jpg",
+    "file": "women_en_hk_1375893003_edf455f0.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Casual",
+    "path": "Fashion_DB/H&M/Casual/women_en_hk_1375894003_bc54188b.jpg",
+    "file": "women_en_hk_1375894003_bc54188b.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1328032002_1c321522.jpg",
+    "file": "women_en_hk_1328032002_1c321522.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1335619001_0d779f22.jpg",
+    "file": "women_en_hk_1335619001_0d779f22.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1338293001_3901f273.jpg",
+    "file": "women_en_hk_1338293001_3901f273.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1338516001_fc26fff5.jpg",
+    "file": "women_en_hk_1338516001_fc26fff5.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1342358001_20cf76c4.jpg",
+    "file": "women_en_hk_1342358001_20cf76c4.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1343676001_6e5add6c.jpg",
+    "file": "women_en_hk_1343676001_6e5add6c.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1343985001_2124be31.jpg",
+    "file": "women_en_hk_1343985001_2124be31.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1345070001_ec1e45f8.jpg",
+    "file": "women_en_hk_1345070001_ec1e45f8.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1350052001_645cf588.jpg",
+    "file": "women_en_hk_1350052001_645cf588.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1362355001_2abca551.jpg",
+    "file": "women_en_hk_1362355001_2abca551.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Formal_Dress",
+    "path": "Fashion_DB/H&M/Formal_Dress/women_en_hk_1371309001_82fcedad.jpg",
+    "file": "women_en_hk_1371309001_82fcedad.jpg",
+    "category": "dress",
+    "style": "formal",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/H&M/Loungewear/women_en_hk_1248828015_05699768.jpg",
+    "file": "women_en_hk_1248828015_05699768.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/H&M/Loungewear/women_en_hk_1347090004_7cac0499.jpg",
+    "file": "women_en_hk_1347090004_7cac0499.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/H&M/Loungewear/women_en_hk_1352366002_3545828a.jpg",
+    "file": "women_en_hk_1352366002_3545828a.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/H&M/Loungewear/women_en_hk_1357230003_8779315b.jpg",
+    "file": "women_en_hk_1357230003_8779315b.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Loungewear",
+    "path": "Fashion_DB/H&M/Loungewear/women_en_hk_1373217003_c03b5fd0.jpg",
+    "file": "women_en_hk_1373217003_c03b5fd0.jpg",
+    "category": "top",
+    "style": "casual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1317747001_aadfecc8.jpg",
+    "file": "men_en_hk_1317747001_aadfecc8.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1317985001_70f992aa.jpg",
+    "file": "men_en_hk_1317985001_70f992aa.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1326513002_e68797fc.jpg",
+    "file": "men_en_hk_1326513002_e68797fc.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1335450001_a816ab16.jpg",
+    "file": "men_en_hk_1335450001_a816ab16.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1339357001_252ee845.jpg",
+    "file": "men_en_hk_1339357001_252ee845.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1342228001_24370aba.jpg",
+    "file": "men_en_hk_1342228001_24370aba.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1345426001_f86d6ccf.jpg",
+    "file": "men_en_hk_1345426001_f86d6ccf.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1351283002_89ee7460.jpg",
+    "file": "men_en_hk_1351283002_89ee7460.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1352688001_d8a7a6f5.jpg",
+    "file": "men_en_hk_1352688001_d8a7a6f5.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1354590001_b0b9a31a.jpg",
+    "file": "men_en_hk_1354590001_b0b9a31a.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1355835003_ea70144a.jpg",
+    "file": "men_en_hk_1355835003_ea70144a.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1355848003_4763299e.jpg",
+    "file": "men_en_hk_1355848003_4763299e.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1355879001_a74c1ca0.jpg",
+    "file": "men_en_hk_1355879001_a74c1ca0.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1359561001_d5140835.jpg",
+    "file": "men_en_hk_1359561001_d5140835.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1363611002_7febb4b9.jpg",
+    "file": "men_en_hk_1363611002_7febb4b9.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/men_en_hk_1366266001_aa13a653.jpg",
+    "file": "men_en_hk_1366266001_aa13a653.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Outerwear",
+    "path": "Fashion_DB/H&M/Outerwear/women_en_hk_1333877001_b8036feb.jpg",
+    "file": "women_en_hk_1333877001_b8036feb.jpg",
+    "category": "outerwear",
+    "style": "smartCasual",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_0967955181_9437b3c6.jpg",
+    "file": "men_en_hk_0967955181_9437b3c6.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_0972640188_819179c9.jpg",
+    "file": "men_en_hk_0972640188_819179c9.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_0972640215_3556849d.jpg",
+    "file": "men_en_hk_0972640215_3556849d.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1034065203_8267b4f6.jpg",
+    "file": "men_en_hk_1034065203_8267b4f6.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1048152067_2c953bdb.jpg",
+    "file": "men_en_hk_1048152067_2c953bdb.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1274615005_1a2e048f.jpg",
+    "file": "men_en_hk_1274615005_1a2e048f.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1288186002_29514ef4.jpg",
+    "file": "men_en_hk_1288186002_29514ef4.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1307990001_75858843.jpg",
+    "file": "men_en_hk_1307990001_75858843.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1308076013_70ef9a42.jpg",
+    "file": "men_en_hk_1308076013_70ef9a42.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1315487003_44400935.jpg",
+    "file": "men_en_hk_1315487003_44400935.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1317754003_ee593427.jpg",
+    "file": "men_en_hk_1317754003_ee593427.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1320297005_bd8f0d0f.jpg",
+    "file": "men_en_hk_1320297005_bd8f0d0f.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1322176002_666ae271.jpg",
+    "file": "men_en_hk_1322176002_666ae271.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1322176003_8adc45e4.jpg",
+    "file": "men_en_hk_1322176003_8adc45e4.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1325503006_d722156e.jpg",
+    "file": "men_en_hk_1325503006_d722156e.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1326552004_ccbb8bb2.jpg",
+    "file": "men_en_hk_1326552004_ccbb8bb2.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1326553001_d6d0e12e.jpg",
+    "file": "men_en_hk_1326553001_d6d0e12e.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1329855001_422955e0.jpg",
+    "file": "men_en_hk_1329855001_422955e0.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1331257006_dfbad1cb.jpg",
+    "file": "men_en_hk_1331257006_dfbad1cb.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1331624002_b547b7cd.jpg",
+    "file": "men_en_hk_1331624002_b547b7cd.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1334330002_df8fbbd3.jpg",
+    "file": "men_en_hk_1334330002_df8fbbd3.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1337857002_460559c1.jpg",
+    "file": "men_en_hk_1337857002_460559c1.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1340647001_41c13f06.jpg",
+    "file": "men_en_hk_1340647001_41c13f06.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1340647006_a680d85c.jpg",
+    "file": "men_en_hk_1340647006_a680d85c.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1341429003_f9e5382d.jpg",
+    "file": "men_en_hk_1341429003_f9e5382d.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1341511002_bf43e7ae.jpg",
+    "file": "men_en_hk_1341511002_bf43e7ae.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1344244002_45433ecc.jpg",
+    "file": "men_en_hk_1344244002_45433ecc.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1344244004_6c4dc0e7.jpg",
+    "file": "men_en_hk_1344244004_6c4dc0e7.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1345442001_b2583ba0.jpg",
+    "file": "men_en_hk_1345442001_b2583ba0.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1345676001_a6920773.jpg",
+    "file": "men_en_hk_1345676001_a6920773.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1346605001_b89a8c24.jpg",
+    "file": "men_en_hk_1346605001_b89a8c24.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1348295001_af8d32df.jpg",
+    "file": "men_en_hk_1348295001_af8d32df.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1349393001_324e01c6.jpg",
+    "file": "men_en_hk_1349393001_324e01c6.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1352750002_d495bd90.jpg",
+    "file": "men_en_hk_1352750002_d495bd90.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1352750003_0102e2fe.jpg",
+    "file": "men_en_hk_1352750003_0102e2fe.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1353193002_dff15517.jpg",
+    "file": "men_en_hk_1353193002_dff15517.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1353878001_54280410.jpg",
+    "file": "men_en_hk_1353878001_54280410.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1354301002_00ddcd8e.jpg",
+    "file": "men_en_hk_1354301002_00ddcd8e.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1363605001_7682af4b.jpg",
+    "file": "men_en_hk_1363605001_7682af4b.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1364613001_10127dc1.jpg",
+    "file": "men_en_hk_1364613001_10127dc1.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1364626001_1b1226c6.jpg",
+    "file": "men_en_hk_1364626001_1b1226c6.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1365087002_a45ca0fe.jpg",
+    "file": "men_en_hk_1365087002_a45ca0fe.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1367683002_eb857475.jpg",
+    "file": "men_en_hk_1367683002_eb857475.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1372132001_9f2941c3.jpg",
+    "file": "men_en_hk_1372132001_9f2941c3.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/men_en_hk_1377518004_d2ad6683.jpg",
+    "file": "men_en_hk_1377518004_d2ad6683.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "male"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1045459077_04cdb591.jpg",
+    "file": "women_en_hk_1045459077_04cdb591.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1222670056_c6a7d3f2.jpg",
+    "file": "women_en_hk_1222670056_c6a7d3f2.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1222670060_e055cd25.jpg",
+    "file": "women_en_hk_1222670060_e055cd25.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1242877051_66659397.jpg",
+    "file": "women_en_hk_1242877051_66659397.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1290209024_a4fc37ec.jpg",
+    "file": "women_en_hk_1290209024_a4fc37ec.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1323767001_93324396.jpg",
+    "file": "women_en_hk_1323767001_93324396.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1330549001_58316c24.jpg",
+    "file": "women_en_hk_1330549001_58316c24.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1331234001_7e66606b.jpg",
+    "file": "women_en_hk_1331234001_7e66606b.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1333846002_7fbcd167.jpg",
+    "file": "women_en_hk_1333846002_7fbcd167.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1334507001_31da2fea.jpg",
+    "file": "women_en_hk_1334507001_31da2fea.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1338366001_ae187752.jpg",
+    "file": "women_en_hk_1338366001_ae187752.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1340353002_ab7aa00f.jpg",
+    "file": "women_en_hk_1340353002_ab7aa00f.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1341689031_cae28539.jpg",
+    "file": "women_en_hk_1341689031_cae28539.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1342255003_f028d71f.jpg",
+    "file": "women_en_hk_1342255003_f028d71f.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1346167001_47cedd00.jpg",
+    "file": "women_en_hk_1346167001_47cedd00.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1347099007_032f1a43.jpg",
+    "file": "women_en_hk_1347099007_032f1a43.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1347763001_cf6973ec.jpg",
+    "file": "women_en_hk_1347763001_cf6973ec.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1356810001_05aa00fd.jpg",
+    "file": "women_en_hk_1356810001_05aa00fd.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1357532001_9b7bee9d.jpg",
+    "file": "women_en_hk_1357532001_9b7bee9d.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1359700001_6592cad2.jpg",
+    "file": "women_en_hk_1359700001_6592cad2.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
+    "brand": "H&M",
+    "fashionDbCategory": "Streetwear",
+    "path": "Fashion_DB/H&M/Streetwear/women_en_hk_1365590001_0dd141cc.jpg",
+    "file": "women_en_hk_1365590001_0dd141cc.jpg",
+    "category": "top",
+    "style": "streetwear",
+    "itemGender": "female"
+  },
+  {
     "brand": "Uniqlo",
     "fashionDbCategory": "Athletic_Sport",
     "path": "Fashion_DB/Uniqlo/Athletic_Sport/sport_men_469292_us_sub3.jpg",

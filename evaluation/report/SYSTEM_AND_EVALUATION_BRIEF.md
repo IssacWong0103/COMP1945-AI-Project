@@ -80,8 +80,8 @@ POST /api/recommend {venue, preferredStyle?, feedback?, weather?, timeOfDay?,
 
 - Key files: `backend/app/services/matching.py`,
   `backend/app/services/fashion_index.py` (TF-IDF/Jaccard retrieval over a
-  one-time scraped `captions.jsonl` of retailer model outfits: Uniqlo, Zara,
-  G2000).
+  one-time scraped `captions.jsonl` of retailer model outfits: H&M, Uniqlo,
+  GU).
 - `useReference=false` skips the reference boost, the visual styling step, and
   the inspiration/reference URL — this is the **ablation switch** we added for
   evaluation.

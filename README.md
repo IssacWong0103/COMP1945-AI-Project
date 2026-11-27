@@ -4,27 +4,17 @@
 
 ## Fashion Database
 
-Reference images of model photos from fashion retailers, categorized by style. Used for outfit recommendation model training.
+Reference images of model photos from fashion retailers, categorized by style. Used for outfit recommendation.
+
+Images are committed under `Fashion_DB/{brand}/{style}/`. Clone the repo to get the full set.
 
 ### Brands
 
-| Brand | Images | Method |
-|-------|--------|--------|
-| Uniqlo | ~264 | Direct images (committed) |
-| Zara | ~2,188 | URL manifest + download script |
-
-### Setup
-
-**Uniqlo images** are committed directly - available after cloning.
-
-**Zara images** need to be downloaded (too many to commit):
-
-```bash
-cd Fashion_DB/Zara
-python3 download_zara.py
-```
-
-This downloads all 2,188 model photos into categorized subfolders using 8 concurrent threads. Takes ~5 minutes.
+| Brand | Images |
+|-------|--------|
+| H&M | 400 |
+| Uniqlo | 264 |
+| GU | 186 |
 
 ### Categories
 
@@ -35,9 +25,10 @@ This downloads all 2,188 model photos into categorized subfolders using 8 concur
 - `Formal_Dress` - Dresses, jumpsuits
 - `Athletic_Sport` - Sportswear, activewear
 - `Loungewear` - Loungewear, sleepwear
+- `Streetwear` - Streetwear looks
 
 ### Image Sources
 
-- **Zara US** (zara.com/us) - diverse Western models
-- **Zara HK** (zara.com/hk) - Asian models
-- **Uniqlo US** (uniqlo.com/us) - mixed model diversity
+- **H&M HK** (hm.com/en_hk)
+- **Uniqlo US** (uniqlo.com/us)
+- **GU** (gu-global.com)
