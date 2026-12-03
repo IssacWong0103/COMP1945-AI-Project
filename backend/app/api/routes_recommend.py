@@ -33,7 +33,6 @@ def _persist(db: Session, outfit: OutfitOut, venue: str) -> OutfitOut:
     db.add(row)
     return outfit
 
-
 @router.post("/recommend", response_model=RecommendResponse)
 def recommend(payload: RecommendRequest, db: Session = Depends(get_db)) -> RecommendResponse:
     started = perf_counter()
