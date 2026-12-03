@@ -47,6 +47,41 @@ Open a result to view, download, or save it:
 
 ![USTyle Profile with full-body photo](docs/screenshots/ustyle-profile.png)
 
+## AI APIs
+
+USTyle is powered by two external AI models. Outfit ranking itself (which pieces to wear for a lecture vs a career fair) is computed locally from wardrobe tags, venue formality, colour cohesion, and the fashion-caption index. The APIs below handle **vision understanding** and **image generation**.
+
+### 1. DeepSeek Flash (`deepseek-flash`)
+
+Vision-language model via `https://api.deepseek.com/chat/completions`. We send a clothing or body photo plus a strict JSON prompt; the model returns structured labels we store and later score against.
+
+| Where in the app | What the API does |
+| --- | --- |
+| **Closet upload** | Screens every photo: is this clothing, and is it **one standalone item** (a pair of shoes counts as one)? Rejects pets, scenery, people wearing outfits, collages, and multi-item shots. For accepted items it catalogues **category** (top / bottom / outerwear / dress / shoes / accessory), **colour**, **cut**, **style**, **formality 0–100**, **item gender**, and a short factual description. Those tags unlock Studio and drive matching. |
+| **Profile photo check** | Confirms a body photo is **full-body** (head to feet) and that the **face is visible**, so try-on has a usable identity image. |
+| **Profile analysis** | Infers **apparent gender** and a **hex skin tone** from exposed skin (face, arms, or legs). The UI pre-fills those fields; try-on later uses them so generated clothes sit on the same person. |
+| **Studio (after ranking)** | Looks at a matched fashion-database model photo and writes 1–2 sentences on **how** the look is styled (layering, tucks, cuffs, proportions). This does **not** change which outfits are chosen; it is styling guidance passed into try-on. |
+
+Without DeepSeek Flash, wardrobe uploads cannot be verified and are rejected. Profile analysis can fall back to a local skin-tone heuristic; the full-body check is skipped if the call fails.
+
+### 2. GPT Image-2 (`gpt-image-2-image-to-image`)
+
+Image-to-image generator used for **virtual try-on**. Studio’s **Try on** action sends:
+
+1. the student’s full-body photo (identity, pose, body shape),
+2. the selected wardrobe item photos (the actual garments),
+3. an optional fashion-database model photo (styling reference only),
+4. a prompt: keep the **same person**, dress them in the listed garments, respect height / weight / gender / skin tone, campus-appropriate photorealistic output.
+
+GPT Image-2 composites those references into a new full-body photograph (2:3, ~1K). Results are stored under Try-On and can be saved to Looks. If generation is unavailable, the app falls back to a labelled collage of the same pieces so the flow still completes.
+
+```
+Closet photo ──► DeepSeek Flash ──► tags in the database
+Profile photo ──► DeepSeek Flash ──► full-body check + skin tone / gender
+Studio create ──► local matcher ──► outfits (+ optional DeepSeek styling note)
+Try-On        ──► GPT Image-2   ──► rendered photo of you in those clothes
+```
+
 ## Quick start
 
 ```bash
